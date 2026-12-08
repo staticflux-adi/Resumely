@@ -3,9 +3,9 @@ import { motion, type Variants } from 'framer-motion'
 import { Quote } from 'lucide-react'
 
 const TESTIMONIALS = [
-  { quote: 'I built a resume that actually looked like it came from a design studio. Landed three interviews in a week.', name: 'Priya Sharma', role: 'Product Designer' },
-  { quote: 'The drag-and-drop reordering saved me so much time reorganizing my experience for different roles.', name: 'Daniel Cho', role: 'Software Engineer' },
-  { quote: 'Clean, fast, and the PDF export quality is genuinely better than tools I paid for.', name: 'Amara Okafor', role: 'Marketing Manager' },
+  { quote: 'I built a resume that actually looked like it came from a design studio. Landed a interview in a week.', name: 'Priya Sharma', role: 'Product Designer' },
+  { quote: 'The drag-and-drop reordering saved me so much time reorganizing my experience for different roles.', name: 'Deepak Bajaj', role: 'Software Engineer' },
+  { quote: 'Clean, fast, and the PDF export quality is genuinely better than tools I paid for.', name: 'Miheer Parab', role: 'Marketing Manager' },
 ]
 
 const container: Variants = { hidden: {}, visible: { transition: { staggerChildren: 0.1 } } }

@@ -20,7 +20,7 @@ export default function CTA() {
             Ready to build your resume?
           </h2>
           <p className="mx-auto mt-4 max-w-md text-lg text-emerald-50/80">
-            It takes less than 10 minutes. No credit card, no account, no catch.
+            It takes less than 10 minutes. No Sign Up, no account, no catch.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
